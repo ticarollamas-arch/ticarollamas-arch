@@ -1,21 +1,58 @@
-<p align="center"><img src="assets/banner.svg" alt="Ana Caroline Lamas — desenvolvedora de ferramentas de segurança (Red Team)" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Ana Caroline Lamas — Hacker Ética, Red Team Specialist, AppSec e DevSecOps" width="100%"></p>
 
-# Ana Caroline Lamas
+<h1 align="center">Ana Caroline Lamas</h1>
 
-**Desenvolvedora de ferramentas de segurança · Red Team · Python · Arquitetura de soluções**
-Nova Lima, MG – Brasil
+<p align="center">
+  <b>Hacker Ética · Red Team Specialist · Software Developer · AppSec | DevSecOps</b><br>
+  Fundadora do <b>CyberHuntLab</b> · Nova Lima, MG – Brasil
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana_Caroline_Lamas-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/ana-caroline-lamas-605152351)
-[![Email](https://img.shields.io/badge/Email-acarollamas@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:acarollamas@gmail.com)
-[![Site](https://img.shields.io/badge/Site-cyberhuntlab.com.br-111111)](https://cyberhuntlab.com.br)
+<p align="center">
+  <a href="https://linkedin.com/in/ana-caroline-lamas-605152351"><img src="https://img.shields.io/badge/LinkedIn-Ana_Caroline_Lamas-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://instagram.com/anacarolinelamas"><img src="https://img.shields.io/badge/Instagram-@anacarolinelamas-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="mailto:acarollamas@gmail.com"><img src="https://img.shields.io/badge/Email-acarollamas@gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://cyberhuntlab.com.br"><img src="https://img.shields.io/badge/Site-cyberhuntlab.com.br-111111" alt="Site"></a>
+  <img src="https://img.shields.io/badge/GSoC_2026-BRL--CAD-8B5CF6?logo=google&logoColor=white" alt="GSoC 2026 BRL-CAD">
+</p>
 
 ---
 
+```bash
+$ whoami
+ana_caroline_lamas  # hacker ética · red team · appsec · devsecops
+
+$ cat foco.txt
+- Red Team e bug bounty autorizado: reconhecimento, varredura e controle de acesso
+- AppSec: análise estática, taint analysis, OWASP Top 10, CWE/CVE/CVSS
+- DevSecOps: segurança no pipeline (GitHub Actions, Docker, cloud)
+- Desenvolvimento de ferramentas de segurança em Python
+```
+
 Desenvolvo ferramentas de segurança — reconhecimento, varredura e teste de controle de acesso para bug bounty autorizado — com atuação em Red Team e Blue Team. Parto de um problema e desenho a solução inteira: de onde vêm os dados, o que pode dar errado, quem decide o quê e como provar que funciona. Depois implemento em Python, no terminal, e publico.
 
-Fui administradora do **Google Summer of Code 2026** pela organização open source **BRL-CAD**, cuidando de prazos, avaliações e suporte aos contribuidores.
+## 🌐 Open Source · Google Summer of Code 2026
 
-## Como eu desenho uma solução
+<table>
+<tr>
+<td width="110" align="center"><img src="https://img.shields.io/badge/GSoC-2026-4285F4?logo=google&logoColor=white" alt="GSoC 2026"></td>
+<td>
+Participei do <b>Google Summer of Code 2026</b> nos projetos da organização open source <b><a href="https://brlcad.org">BRL-CAD</a></b> — sistema de modelagem sólida 3D (CSG) de código aberto.
+Atuei na administração do programa pela organização: prazos, avaliações e suporte aos contribuidores dos projetos.
+</td>
+</tr>
+</table>
+
+## 🛡️ Áreas de atuação
+
+| Área | O que faço |
+|---|---|
+| 🎩 **Hacking ético / Red Team** | Reconhecimento passivo, mapeamento de superfície de ataque e testes de controle de acesso, sempre dentro de escopo autorizado |
+| 🔐 **AppSec** | Revisão de código, análise estática, classificação por CWE e priorização por CVSS |
+| ⚙️ **DevSecOps** | Segurança no ciclo de entrega: CI/CD, containers, segredos e deploy em cloud |
+| 💻 **Desenvolvimento** | Ferramentas de linha de comando e aplicações web em Python e TypeScript |
+| 🧪 **CyberHuntLab** | Laboratório próprio de pesquisa e ferramentas de segurança |
+
+## 🧭 Como eu desenho uma solução
 
 Os mesmos princípios aparecem em projetos de assuntos muito diferentes:
 
@@ -38,7 +75,7 @@ flowchart LR
   H -->|não| E
 ```
 
-## Soluções
+## 🧰 Soluções
 
 Cada projeto responde a um problema específico. As demos abrem a versão publicada.
 
@@ -54,11 +91,13 @@ Cada projeto responde a um problema específico. As demos abrem a versão public
 | Transformar dados abertos da NASA em informação geoespacial | HACKMIND GeoSentinel | Construído sobre dados abertos | [código](https://github.com/ticarollamas-arch/hackmind-geosentinel) · [demo](https://hackmind-geosentinel.vercel.app) |
 | Mostrar todos os projetos em um só lugar | Bancada de projetos, cada um em `/nome-do-projeto` | Uma página de entrada que leva a cada projeto | [código](https://github.com/ticarollamas-arch/bancada-cyberhuntlab--1-) · [demo](https://bancada-cyberhuntlab-1.vercel.app) |
 
-## Ferramentas
+## 🛠️ Tecnologias
 
-Python · Go (leitura e análise) · TypeScript · Docker · GitHub Actions · Google Cloud · Vercel · LLMs, modelos de pesos abertos e orquestração de agentes · OWASP Top 10 · CWE/CVE/CVSS · análise estática e *taint analysis*
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-## Certificações e formação
+LLMs, modelos de pesos abertos e orquestração de agentes · OWASP Top 10 · CWE/CVE/CVSS · análise estática e *taint analysis*
+
+## 🎓 Certificações e formação
 
 **Segurança**
 - Cibersegurança do Zero à Prática — Santander / DIO
@@ -80,3 +119,7 @@ Python · Go (leitura e análise) · TypeScript · Docker · GitHub Actions · G
 - CrewAI: conceitos, ecossistema e estrutura de projetos — DIO
 - Fundamentos da IA e Pensamento Crítico — DIO
 - Trilhas de desenvolvimento e segurança — Santander, Google e Anthropic
+
+---
+
+<p align="center"><i>Segurança com escopo, evidência e responsabilidade.</i></p>
