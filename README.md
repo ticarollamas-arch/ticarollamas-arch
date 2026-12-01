@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.svg" alt="Ana Caroline Lamas — desenvolvedora Python e segurança de aplicações" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Ana Caroline Lamas — desenvolvedora de ferramentas de segurança (Red Team)" width="100%"></p>
 
 # Ana Caroline Lamas
 
-**Desenvolvedora Python · Arquitetura de soluções · Segurança de aplicações · IA local**
+**Desenvolvedora de ferramentas de segurança · Red Team · Python · Arquitetura de soluções**
 Nova Lima, MG – Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana_Caroline_Lamas-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/ana-caroline-lamas-605152351)
@@ -11,7 +11,7 @@ Nova Lima, MG – Brasil
 
 ---
 
-Parto de um problema e desenho a solução inteira: de onde vêm os dados, o que pode dar errado, quem decide o quê e como provar que funciona. Depois implemento em Python, no terminal, e publico.
+Desenvolvo ferramentas de segurança — reconhecimento, varredura e teste de controle de acesso para bug bounty autorizado — com atuação em Red Team e Blue Team. Parto de um problema e desenho a solução inteira: de onde vêm os dados, o que pode dar errado, quem decide o quê e como provar que funciona. Depois implemento em Python, no terminal, e publico.
 
 Fui administradora do **Google Summer of Code 2026** pela organização open source **BRL-CAD**, cuidando de prazos, avaliações e suporte aos contribuidores.
 
