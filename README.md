@@ -30,6 +30,22 @@ $ cat foco.txt
 
 Desenvolvo ferramentas de segurança — reconhecimento, varredura e teste de controle de acesso para bug bounty autorizado — com atuação em Red Team e Blue Team. Parto de um problema e desenho a solução inteira: de onde vêm os dados, o que pode dar errado, quem decide o quê e como provar que funciona. Depois implemento em Python, no terminal, e publico.
 
+## 🔓 Contribuições de segurança open source
+
+| Projeto | Contribuição | Status |
+|---|---|---|
+| **Kubernetes** (kube-apiserver) | [PR #144835](https://github.com/kubernetes/kubernetes/pull/144835): a revogação da chave KMSv2 passa a bloquear novas escritas quando o plugin está unhealthy (corrige [#138950](https://github.com/kubernetes/kubernetes/issues/138950)), com teste de regressão | Em revisão |
+| **Kubernetes** (kubelet) | Correção do desvio na verificação de credencial de pull de imagem ([#137024](https://github.com/kubernetes/kubernetes/issues/137024)) | [Branch da correção](https://github.com/ticarollamas-arch/kubernetes/tree/fix-pull-record-lookup-137024) |
+
+## 📌 Projetos em destaque
+
+| Projeto | O que faz |
+|---|---|
+| [cwehunt](https://github.com/ticarollamas-arch/cwehunt) | Scanner de vulnerabilidades por templates para bug bounty autorizado, só com a biblioteca padrão do Python: trava de escopo, menos falso positivo e cada achado explicado com o comando para reproduzir |
+| [cyber-hunter-lab-integrated-v2](https://github.com/ticarollamas-arch/cyber-hunter-lab-integrated-v2) | Motor de pesquisa de vulnerabilidades com escopo versionado, aprovação humana para testes ativos e trilha de auditoria |
+| [go-traversal-detector](https://github.com/ticarollamas-arch/go-traversal-detector) | Análise estática que encontra *path traversal* em código Go e confere se existe barreira de contenção antes de apontar o candidato |
+| [chattogitbounty](https://github.com/ticarollamas-arch/chattogitbounty) | Agente de terminal em Python para bug bounty autorizado, inventário e relatórios |
+
 ## 🌐 Open Source · Google Summer of Code 2026
 
 <table>
