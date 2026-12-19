@@ -37,7 +37,7 @@ Minha abordagem combina pensamento analítico, arquitetura de sistemas e engenha
 
 | Pull Request | Projeto | Contribuição |
 |---|---|---|
-| [**#144835**](https://github.com/kubernetes/kubernetes/pull/144835) | **Kubernetes — kube-apiserver** | Correção da expiração da chave de escrita DEK quando o plugin KMSv2 apresenta estado não saudável, incluindo teste de regressão. |
+| [**#144835**](https://github.com/kubernetes/kubernetes/pull/144835) | **Kubernetes — kube-apiserver** | Correção da expiração da chave de escrita DEK quando o plugin KMSv2 apresenta estado não saudável, incluindo teste de regressão. Issue [#138950](https://github.com/kubernetes/kubernetes/issues/138950). |
 | [**#144811**](https://github.com/kubernetes/kubernetes/pull/144811) | **Kubernetes — kubelet** | Correção do desvio na verificação de credenciais de pull de imagens no mecanismo MustAttemptImagePull. |
 
 ## 🌐 Open Source · Google Summer of Code 2026
